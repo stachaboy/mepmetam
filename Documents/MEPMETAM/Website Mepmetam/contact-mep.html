@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="menu">
+            <div class="logo">MEPMETAM</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-links" class="hidden">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="a propos.html">À Propos</a></li>
+                <li><a href="programme.html">Programmes</a></li>
+                <li><a href="evenement.html">Evenements</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="nous-soutenir.html">Nous soutenir</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <header class="hero">
+            <h1>Contactez-nous</h1>
+            <p>Nous serions ravis de vous lire!</p>
+        </header>
+        <main class="contact">
+            <form id="contactForm">
+                <input type="text" placeholder="Votre email" required>
+                <textarea placeholder="Votre message..." required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+            <p>Ou Ecrivez-nous directement: mepmetam4@gmail.com</p>
+        </main>
+        <footer>
+            <p>© MEPMETAM 2025 • YouTube • Facebook • Instagram</p>
+        </footer>
+        <script>
+            function toggleMenu(){
+                document.getElementById("nav-links").classList.toggle("hidden");
+            }
+        </script>
+    </body>
+</html>

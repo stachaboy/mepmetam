@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEPMETAM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Menu principal-->
+    <nav class="menu">
+        <div class="logo">MEPMETAM</div>
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul id="nav-links" class="hidden">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="a propos.html">À Propos</a></li>
+            <li><a href="programme.html">Programmes</a></li>
+            <li><a href="evenement.html">Evenements</a></li>
+            <li><a href="Blog.html">Blog</a></li>
+            <li><a href="nous-soutenir.html">Nous soutenir</a></li>
+            <li><a href="contact-mep.html">Contact</a></li>
+        </ul>
+    </nav>
+    <!--En-tete-->
+    <header class="hero">
+        <h1>MEPMETAM</h1>
+        <p>Marchons Ensemble pour Precher le Message des Trois Anges dans le Monde</p>
+        <img src="mep-logo.png" alt="Main levee vers le ciel">
+    </header>
+    <!-- Section Mission -->
+     <section  class="mission">
+        <h2>Notre Mission</h2>
+        <ul>
+        <li>Evangeliser avec des messages inspires</li>
+        <li>Reveiller la foi des croyants</li>
+        <li>Diffuser le mes des Trois Anges dans le Monde</li>
+        </ul>
+     </section>
+     <!-- Section Programmes -->
+      <section class="programmes">
+        <h2>Nos Programmes</h2>
+        <div class="cards">
+        <div class="card">
+            <img src="bible.jpg" alt="La Bible parle">
+            <h3>La Bible parle</h3>
+            <p>Enseignements bibliques puissants chaque semaine.</p>
+        </div>
+        <div class="card">
+            <img src="priere.jpg" alt="moment de priere">
+            <h3>moment de priere en ligne</h3>
+            <p>Campagne intense de priere et evangelisation.</p>
+        </div>
+        </div>
+      </section>
+      <!-- Section Contact-->
+       <section class="contact">
+        <h2>Laissez un message</h2>
+        <form action="contact.php" method="post">
+            <input type="text" placeholder="Votre nom" required>
+            <textarea placeholder="Votre commentaire..." required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+       </section>
+       <footer>
+        <p>© MEPMETAM 2025 • YouTube • Facebook • Instagram</p>
+       </footer>
+       <script>
+        function toggleMenu() {
+            document.getElementById("nav-links").classList.toggle("hidden");
+        }
+       </script>
+</body>
+</html>

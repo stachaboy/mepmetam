@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Programmes - MEPMETAM</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="menu">
+            <div class="logo">MEPMETAM</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-links" class="hidden">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="a propos.html">À Propos</a></li>
+                <li><a href="#">Programmes</a></li>
+                <li><a href="evenement.html">Evenements</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="nous-soutenir.html">Nous soutenir</a></li>
+                <li><a href="contact-mep.html">Contact</a></li>
+            </ul>
+        </nav>
+        <header class="hero">
+            <h1>Nos Programmes</h1>
+            <p>Retrouvez ici tous les contenus spirituels diffusés par MEPMETAM</p>
+        </header>
+        <main class="programmes">
+            <section class="programme-list">
+                <div class="programme">
+                    <h2>Bon Sabbat</h2>
+                    <p>L'Emission qui prepare votre esprit pour le Sabbat. Chaque vendredi 20h00</p>
+                    <a href="https://www.youtube.com/@mepmetam" target="_blank">Voir sur YouTube</a>
+                </div>
+                <div class="programme">
+                    <h2>Moment de priere special</h2>
+                    <p>Une série consacrée a la prière et l’évangélisation</p>
+                    <a href="https://www.youtube.com/@mepmetam" target="_blank">Voir sur YouTube</a>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>© MEPMETAM 2025 • YouTube • Facebook • Instagram</p>
+        </footer>
+        <script>
+            function toggleMenu(){
+                document.getElementById("nav-links").classList.toggle("hidden")
+            }
+        </script>
+    </body>
+</html>

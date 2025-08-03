@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Blog</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="menu">
+            <div class="logo">MEPMETAM</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-links" class="hidden">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="a propos.html">À Propos</a></li>
+                <li><a href="programme.html">Programmes</a></li>
+                <li><a href="evenement.html">Evenements</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="nous-soutenir.html">Nous soutenir</a></li>
+                <li><a href="contact-mep.html">Contact</a></li>
+            </ul>
+        </nav>
+        <header class="hero">
+            <h1>Blog MEPMETAM</h1>
+            <p>Méditations, enseignements et actualités pour grandir dans la foi</p>
+        </header>
+        <main class="blog">
+            <section class="articles">
+                <div class="article">
+                <h2>La foi face aux défis</h2>
+                <p>Comment rester ferme quand le doute frappe? Une meditation biblique pour prendre courage.</p>
+                <a href="#">Lire l'article</a>
+                </div>
+                <div class="commentaire-section">
+                    <h3>Laissez un commentaire</h3>
+                    <form id="commentForm">
+                        <input type="text" id="nom" placeholder="Votre nom" required>
+                        <textarea id="message" placeholder="Votre commentaire..." required></textarea>
+                        <button type="submit">Envoyer</button>
+                    </form>
+                    <div id="commentaires-liste"></div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>© MEPMETAM 2025 • YouTube • Facebook • Instagram</p>
+        </footer>
+        <script>
+            function toggleMenu(){
+                document.getElementById("nav-links").classList.toggle("hidden");
+            }
+            const form = document.getElementById('commentForm');
+            const liste = document.getElementById('commentaires-liste');
+            form.addEventListener('submit', function(e){
+                e.preventDefault();
+                const nom = document.getElementById('nom').value.trim();
+                const message = document.getElementById('message').value.trim();
+                if (nom && message){
+                    const date = new Date().toLocaleString();
+                    const commentaireHTML = `
+                    <div class="commwntaire">
+                        <p><strong>${nom}</strong> <em>(${date})</em></p>
+                        <p>${message}</p>
+                    </div>
+            `;
+            liste.innerHTML += commentaireHTML;
+            form.reset()
+        }
+            })
+        </script>
+    </body>
+</html>

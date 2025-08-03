@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>A propos-MEPMETAM</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="menu">
+            <div class="logo">MEPMETAM</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-links" class="hidden">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#">À Propos</a></li>
+                <li><a href="programme.html">Programmes</a></li>
+                <li><a href="evenement.html">Evenements</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="nous-soutenir.html">Nous soutenir</a></li>
+                <li><a href="contact-mep.html">Contact</a></li>
+            </ul>
+        </nav>
+        <header class="hero">
+            <h1>À propos de MEPMETAM</h1>
+            <p>Qui sommes-nous? Pourquoi faisons-nous ce que nous faisons?</p>
+            <img src="hero.jpg" alt="Image spirituelle de groupe">
+        </header>
+        <main class="apropos">
+            <section class="histoire">
+                <h2>Notre histoire</h2>
+                <p>MEPMETAM est né d’un profond désir d’annoncer l’Evangile avec puissance et clarté. Depuis sa création, le ministère œuvre à réveiller la foi, motiver les cœurs, et propager le message des Trois Anges à travers des formats modernes.</p>
+                <button onclick="showMore('missionDetails')">Lire la mission complete</button>
+                <div id="missionDetails" class="hidden">
+                    <p>Nous croyons que chaque âme a une valeur infinie. C’est pourquoi MEPMETAM s’engage à offrir des messages bibliques accessibles, des programmes dynamiques et un accompagnement spirituel sincère, dans un esprit de prière et de service.</p>
+                </div>
+            </section>
+            <section class="equipe">
+                <h2>Notre equipe</h2>
+                <div class="cards">
+                    <div class="card">
+                        <img src="pdg.jpg" alt="pdg">
+                        <h3>Staël DERISME</h3>
+                        <p>Un jeune visionnaire du ministère, enseignant biblique passionné</p>
+                    </div>
+                    <div class="card">
+                        <img src="technicien.jpg" alt="Support technique">
+                        <h3>Ben-Schaël DERISME</h3>
+                        <p>Coordinateur technique, diffuse le message aux quatre coins du monde.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>© MEPMETAM • YouTube • Facebook • Instagram</p>
+        </footer>
+        <script>
+            function toggleMenu(){
+                document.getElementById("nav-links").classList.toggle("hidden");
+            }
+            function showMore(id){
+                const el = document.getElementById(id);
+                el.classList.toggle("hidden");
+            }
+        </script>
+    </body>
+</html>

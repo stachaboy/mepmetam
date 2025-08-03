@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Evenements</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="menu">
+            <div class="logo">MEPMETAM</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-links" class="hidden">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="a propos.html">À Propos</a></li>
+                <li><a href="programme.html">Programmes</a></li>
+                <li><a href="#">Evenements</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="nous-soutenir.html">Nous soutenir</a></li>
+                <li><a href="contact-mep.html">Contact</a></li>
+            </ul>
+        </nav>
+        <header class="hero">
+            <h1>Nos Événements</h1>
+            <p>Rejoignez-nous pour vivre des moment de foi et de partage.</p>
+            <img src="mep-logo.png" alt="mep-logo">
+        </header>
+        <main class="evenements">
+            <section class="event-list">
+                <div class="event">
+                    <h2>Sabbats Speciaux</h2>
+                    <p>Chaque trimestre, MEPMETAM orginise un sabbat dédié au réveil spirituel.</p>
+                    <p><strong>Date prochaine:</strong> 28 septembre 2025</p>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>© MEPMETAM 2025 • YouTube • Facebook • Instagram</p>
+        </footer>
+        <script>
+            function toggleMenu(){
+                document.getElementById("nav-links").classList.toggle("hidden");
+            }
+        </script>
+    </body>
+</html>
